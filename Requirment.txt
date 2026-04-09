@@ -1,0 +1,6 @@
+# Required Python libraries for Student Analysis Dashboard Project
+# Install all dependencies using: pip install -r requirements.txt
+
+pandas>=2.0.0        # Data processing and analysis (data handle karne ke liye)
+streamlit>=1.30.0    # Dashboard and web app interface (UI banane ke liye)
+openpyxl>=3.1.0      # Excel file read/write support (Excel handle karne ke liye)
